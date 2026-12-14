@@ -19,7 +19,8 @@
     "maps:login": "pnpm exec tsx scripts/playwright-maps-login.ts",
     "maps:profiles": "pnpm exec tsx scripts/list-chrome-profiles.ts",
     "maps:sync-profile": "pnpm exec tsx scripts/sync-chrome-profile.ts",
-    "maps:kill-chrome": "pnpm exec tsx scripts/kill-chrome.ts"
+    "maps:kill-chrome": "pnpm exec tsx scripts/kill-chrome.ts",
+    "jobs:find": "pnpm exec tsx scripts/find-big4-jobs.ts"
   },
     "devDependencies": {
     "@types/node": "^22.10.2",

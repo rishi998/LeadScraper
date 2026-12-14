@@ -6,6 +6,8 @@ import { BusinessesController } from './businesses.controller';
 import { ExportsController } from './exports.controller';
 import { HealthController } from './health.controller';
 import { DashboardController } from './dashboard.controller';
+import { CareerJobsController } from './career-jobs.controller';
+import { CareerJobsService } from './career-jobs.service';
 import { SearchJobsService } from './search-jobs.service';
 import { BusinessesService } from './businesses.service';
 import { ExportsService } from './exports.service';
@@ -19,6 +21,7 @@ import { JOB_QUEUE } from './tokens';
     SearchJobsController,
     BusinessesController,
     ExportsController,
+    CareerJobsController,
   ],
   providers: [
     {
@@ -31,6 +34,7 @@ import { JOB_QUEUE } from './tokens';
     SearchJobsService,
     BusinessesService,
     ExportsService,
+    CareerJobsService,
   ],
   exports: [JOB_QUEUE],
 })

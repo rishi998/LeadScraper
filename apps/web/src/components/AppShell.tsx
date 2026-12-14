@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useState, type ReactNode } from 'react';
 import {
   AuditIcon,
+  BriefcaseIcon,
   BuildingIcon,
   DashboardIcon,
   ExportIcon,
@@ -23,6 +24,7 @@ const NAV: Array<{
   { href: '/businesses', label: 'Businesses', icon: BuildingIcon },
   { href: '/audits', label: 'Audits', icon: AuditIcon },
   { href: '/exports', label: 'Exports', icon: ExportIcon },
+  { href: '/jobs', label: 'MNC Jobs', icon: BriefcaseIcon },
 ];
 
 function isActive(pathname: string, href: string, exact?: boolean) {

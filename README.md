@@ -51,6 +51,17 @@ Or separately: `pnpm dev:api` · `pnpm dev:worker` · `pnpm dev:web`
 - API: http://localhost:3001/health  
 - Web: http://localhost:3000  
 
+## MNC job finder
+
+Searches job boards and company career sites, then ranks postings against `packages/careers/src/profile.ts`.
+
+Job boards: **LinkedIn, Naukri, Instahyre, Cutshort, Hirist, Wellfound**. Naukri and Hirist currently block or hide listings from scripts (recaptcha / browser-only pages); the run records that instead of inventing results. Direct career portals that already work (Big 4, Amazon, Accenture, and others) are still queried.
+
+- **Command line (no MongoDB needed):** `pnpm jobs:find` → `exports/mnc-jobs.xlsx` (5–10 minutes for all sources). `pnpm jobs:find -- 60` prints the top 60 in the terminal.
+- **Dashboard (optional):** **MNC Jobs** at `/jobs` — needs MongoDB.
+
+Score (0–100) = skills 45 + role 25 + experience 20 + location 10. Some sites block automation (Infosys, TCS, Cognizant, Microsoft) and are not included yet.
+
 ## Deploy to Vercel (dashboard)
 
 The Next.js app deploys to Vercel; API + worker run on Railway/VPS + MongoDB Atlas.

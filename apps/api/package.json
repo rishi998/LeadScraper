@@ -11,6 +11,7 @@
     "lint": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
+    "@leadintel/careers": "workspace:*",
     "@leadintel/database": "workspace:*",
     "@leadintel/job-queue": "workspace:*",
     "@leadintel/shared": "workspace:*",
